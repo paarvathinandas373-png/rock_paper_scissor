@@ -1,7 +1,7 @@
 # Rock Paper Scissors Game ✊✋✌️
 
 ## About the Project
-This is a simple Rock Paper Scissors game built using Python
+This is a simple Rock Paper Scissors game built using Python.
 
 The player competes against the computer. The computer randomly selects Rock, Paper, or Scissors, and the winner is decided based on the game rules.
 
@@ -15,7 +15,7 @@ The player competes against the computer. The computer randomly selects Rock, Pa
 - Displays whether the player wins, loses, or ties.
 - Keeps track of the player's and computer's scores.
 - Allows the player to play multiple rounds.
-- Displays the final score when the game ends.
+- Displays the final score when the game ends
 
 ## How to Run
 
